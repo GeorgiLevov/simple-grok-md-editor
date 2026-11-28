@@ -1,6 +1,8 @@
-# simple-agentic-md
+# simple-grok-md-editor
 
-A single-page Markdown editor with a live side-by-side preview. It is plain HTML, CSS, and JavaScript: no build step, no backend, and no dependencies. The word “agentic” means the app was built by an agent. There are no AI features.
+A single-page Markdown editor with a live side-by-side preview. It is plain HTML, CSS, and JavaScript: no build step, no backend, and no dependencies. Built with agent assistance. There are no AI features in the app itself.
+
+**Live demo:** https://georgilevov.github.io/simple-grok-md-editor/
 
 ## Use it
 
